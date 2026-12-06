@@ -1,0 +1,17 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#080B0A"/><stop offset="1" stop-color="#111714"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B7FF3C"/><stop offset="1" stop-color="#39D353"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#243229" stroke-width="1" opacity=".55"/></pattern>
+</defs>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/><rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+<path d="M0 258H1200" stroke="#B7FF3C" stroke-opacity=".12"/>
+<path d="M820 0L690 130H820L700 250" stroke="#B7FF3C" stroke-opacity=".22" stroke-width="2"/>
+<circle cx="1010" cy="160" r="124" stroke="#B7FF3C" stroke-opacity=".13" stroke-width="1.5"/><circle cx="1010" cy="160" r="94" stroke="#B7FF3C" stroke-opacity=".22" stroke-width="1.5"/>
+<text x="76" y="82" fill="#B7FF3C" font-family="monospace" font-size="17" letter-spacing="5">HELLO, WORLD!</text>
+<text x="72" y="154" fill="#F4F7F4" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">MARCOS ANTÔNIO GOMES</text>
+<text x="76" y="198" fill="#C5D0C8" font-family="Arial, Helvetica, sans-serif" font-size="22">Iniciante em desenvolvimento Back-end</text>
+<rect x="76" y="232" width="8" height="8" rx="2" fill="#B7FF3C"/><text x="96" y="242" fill="#B7FF3C" font-family="monospace" font-size="15">JAVA  /  SPRING BOOT  /  SQL  /  REST APIs</text>
+<text x="916" y="183" fill="url(#glow)" font-family="monospace" font-size="74" font-weight="700">&lt;/&gt;</text>
+<path d="M76 270H540" stroke="#B7FF3C" stroke-width="2" stroke-opacity=".65"/>
+</svg>
