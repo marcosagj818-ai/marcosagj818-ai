@@ -18,7 +18,7 @@
   <a href="https://github.com/marcosagj818-ai">
     <img src="https://img.shields.io/badge/GitHub-marcosagj818--ai-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
-  <img src="https://img.shields.io/badge/Foco-Back--end- B7FF3C?style=for-the-badge" alt="Foco em Back-end"/>
+  <img src="https://img.shields.io/badge/Foco-Back--end-B7FF3C?style=for-the-badge" alt="Foco em Back-end"/>
   <img src="https://img.shields.io/badge/Localização-Minas%20Gerais-2D6A4F?style=for-the-badge" alt="Minas Gerais"/>
 </p>
 
